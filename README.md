@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0202-happy-number) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0258-add-digits) |
 | [3477-fruits-into-baskets-ii](https://github.com/MohammadYousufkhan/Jcoder/tree/master/3477-fruits-into-baskets-ii) |
 ## Ordered Set
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MohammadYousufkhan/Jcoder/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## String
@@ -154,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0067-add-binary) |
 | [0115-distinct-subsequences](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0205-isomorphic-strings) |
