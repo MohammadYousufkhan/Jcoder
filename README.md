@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0088-merge-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0219-contains-duplicate-ii) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0128-longest-consecutive-sequence) |
 | [0219-contains-duplicate-ii](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -249,4 +251,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0021-merge-two-sorted-lists) |
 | [0231-power-of-two](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0509-fibonacci-number) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
