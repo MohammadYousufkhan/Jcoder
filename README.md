@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0387-first-unique-character-in-a-string) |
+| [0394-decode-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0567-permutation-in-string) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0020-valid-parentheses) |
+| [0394-decode-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0394-decode-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/MohammadYousufkhan/Jcoder/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/MohammadYousufkhan/Jcoder/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/MohammadYousufkhan/Jcoder/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0021-merge-two-sorted-lists) |
 | [0231-power-of-two](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0231-power-of-two) |
+| [0394-decode-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0509-fibonacci-number) |
 ## Union-Find
 |  |
