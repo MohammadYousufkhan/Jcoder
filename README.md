@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0049-group-anagrams](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0088-merge-sorted-array) |
 | [0162-find-peak-element](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0162-find-peak-element) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0049-group-anagrams) |
 | [0219-contains-duplicate-ii](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0058-length-of-last-word) |
 | [0115-distinct-subsequences](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0125-valid-palindrome) |
