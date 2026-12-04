@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0128-longest-consecutive-sequence) |
+| [0202-happy-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0242-valid-anagram) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0509-fibonacci-number) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0345-reverse-vowels-of-a-string) |
 | [0567-permutation-in-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0567-permutation-in-string) |
@@ -274,4 +277,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0347-top-k-frequent-elements) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
