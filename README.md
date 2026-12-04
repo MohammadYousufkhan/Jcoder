@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0682-baseball-game) |
 | [0877-stone-game](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0922-sort-array-by-parity-ii) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0258-add-digits) |
+| [0682-baseball-game](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0682-baseball-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/MohammadYousufkhan/Jcoder/tree/master/3477-fruits-into-baskets-ii) |
 ## Ordered Set
 |  |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0020-valid-parentheses) |
 | [0394-decode-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0394-decode-string) |
+| [0682-baseball-game](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/MohammadYousufkhan/Jcoder/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/MohammadYousufkhan/Jcoder/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
