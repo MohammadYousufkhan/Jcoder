@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0567-permutation-in-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0567-permutation-in-string) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0387-first-unique-character-in-a-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/MohammadYousufkhan/Jcoder/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Binary Search
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0567-permutation-in-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/MohammadYousufkhan/Jcoder/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -285,4 +288,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0202-happy-number) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
