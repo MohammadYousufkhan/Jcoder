@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0162-find-peak-element](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0704-binary-search) |
 | [3477-fruits-into-baskets-ii](https://github.com/MohammadYousufkhan/Jcoder/tree/master/3477-fruits-into-baskets-ii) |
 ## Segment Tree
@@ -329,4 +330,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0225-implement-stack-using-queues) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/MohammadYousufkhan/Jcoder/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
